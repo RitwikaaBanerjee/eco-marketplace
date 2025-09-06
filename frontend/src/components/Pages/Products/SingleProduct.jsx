@@ -21,7 +21,7 @@ import { LiaMoneyBillWaveAltSolid } from "react-icons/lia";
 const SingleProduct = () => {
   //title setup
   const dispatch = useDispatch();
-  dispatch(setTitle("FiberNook | Product "));
+  dispatch(setTitle("EcoFinds | Product "));
 
   //navigation and access token
   const navigate = useNavigate();

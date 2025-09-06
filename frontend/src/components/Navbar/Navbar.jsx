@@ -42,7 +42,7 @@ const Navbar = () => {
                 to={`/shop`}
                 className=" p-2 hover:bg-gray-950 bg-black text-white  font-Kdam"
               >
-                FiberNook Stories
+                EcoFinds Stories
               </Link>
             </div>
             <Link to={"/"} className="font-Rubik">

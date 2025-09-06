@@ -30,7 +30,7 @@ const ProductList = () => {
   const { data: products, error, isLoading } = useProductsListQuery();
   const [filteredProducts, setFilteredProducts] = useState([]);
   const dispatch = useDispatch();
-  dispatch(setTitle("FiberNook | Shop"));
+  dispatch(setTitle("EcoFinds | Shop"));
 
   // functionality for sorting filtering searching
   useMemo(() => {

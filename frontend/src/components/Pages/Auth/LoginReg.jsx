@@ -43,7 +43,7 @@ const LoginReg = () => {
                   mb: 2,
                 }}
               >
-                Welcome to Fibernook
+                Welcome to EcoFinds
               </Typography>
               <Box sx={{ borderBottom: 1, borderColor: "divider" }}>
                 <Tabs

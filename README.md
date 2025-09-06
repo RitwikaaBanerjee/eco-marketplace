@@ -1,10 +1,10 @@
-# Fibernook - Sustainable Clothing E-Commerce
+# EcoFinds - Sustainable Clothing E-Commerce
 
-Welcome to Fibernook, an environmentally conscious e-commerce platform built with Django, Django REST Framework (DRF), SQLite, ReactJS, Tailwind CSS, and Redux. Fibernook is dedicated to providing a marketplace for sustainable clothes that are good for both people and the environment.
+Welcome to EcoFinds, an environmentally conscious e-commerce platform built with Django, Django REST Framework (DRF), SQLite, ReactJS, Tailwind CSS, and Redux. EcoFinds is dedicated to providing a marketplace for sustainable clothes that are good for both people and the environment.
 
 ## Table of Contents
 
-- [About Fibernook](#about-fibernook)
+- [About EcoFinds](#about-ecofinds)
 - [Key Features](#key-features)
 - [Technologies Used](#technologies-used)
 - [Getting Started](#getting-started)
@@ -13,9 +13,9 @@ Welcome to Fibernook, an environmentally conscious e-commerce platform built wit
 - [Mission](#mission)
 - [License](#license)
 
-## About Fibernook
+## About EcoFinds
 
-Fibernook is a unique e-commerce project committed to promoting sustainable fashion. Our platform showcases a curated collection of clothing items designed to be eco-friendly, ethically produced, and mindful of their impact on both people and the environment.
+EcoFinds is a unique e-commerce project committed to promoting sustainable fashion. Our platform showcases a curated collection of clothing items designed to be eco-friendly, ethically produced, and mindful of their impact on both people and the environment.
 
 ## Key Features
 
@@ -25,7 +25,7 @@ Fibernook is a unique e-commerce project committed to promoting sustainable fash
 
 - **Responsive UI with ReactJS:** Enjoy a seamless and user-friendly shopping experience with our ReactJS-based front end. The interface is designed for easy navigation and a pleasant browsing experience.
 
-- **Efficient State Management:** Utilizing Redux for state management ensures a smooth and responsive application, enhancing the overall performance of Fibernook.
+- **Efficient State Management:** Utilizing Redux for state management ensures a smooth and responsive application, enhancing the overall performance of EcoFinds.
 
 - **Modern Styling with Tailwind CSS:** The application is styled using Tailwind CSS, providing a modern and visually appealing design that aligns with our commitment to sustainable fashion.
 
@@ -42,13 +42,13 @@ Fibernook is a unique e-commerce project committed to promoting sustainable fash
 
 To run this project locally, follow these steps:
 
-1. Clone the repository: `git clone https://github.com/your-username/fibernook.git`
+1. Clone the repository: `git clone https://github.com/your-username/ecofinds.git`
 2. Install dependencies for the backend: `cd backend && pip install -r requirements.txt`
 3. Run backend server: `python manage.py runserver`
 4. Install dependencies for the frontend: `cd frontend && npm install`
 5. Run frontend development server: `npm start`
 
-Visit `http://localhost:3000` to access the Fibernook application.
+Visit `http://localhost:3000` to access the EcoFinds application.
 
 ## Project Structure
 
@@ -62,7 +62,7 @@ We welcome contributors who share our passion for sustainability. Whether you're
 
 ## Mission
 
-At Fibernook, we believe in making sustainable fashion accessible to everyone. By offering a variety of eco-friendly clothing options and promoting ethical practices throughout the supply chain, we aim to contribute to a more sustainable and responsible fashion industry.
+At EcoFinds, we believe in making sustainable fashion accessible to everyone. By offering a variety of eco-friendly clothing options and promoting ethical practices throughout the supply chain, we aim to contribute to a more sustainable and responsible fashion industry.
 
 ## License
 

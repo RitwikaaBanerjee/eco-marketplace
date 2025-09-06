@@ -4,7 +4,7 @@ import { setTitle } from "../../features/titleSlice";
 const Contact = () => {
   //setting page title
   const dispatch = useDispatch();
-  dispatch(setTitle("FiberNook| Contact Us"));
+  dispatch(setTitle("EcoFinds| Contact Us"));
   return (
     <div>
       Contact Page <hr />

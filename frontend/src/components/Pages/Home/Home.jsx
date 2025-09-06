@@ -10,7 +10,7 @@ import NewsLetters from "./NewsLetters";
 import { useEffect } from "react";
 const Home = () => {
   const dispatch = useDispatch();
-  dispatch(setTitle("FiberNook | Home"));
+  dispatch(setTitle("EcoFinds | Home"));
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
