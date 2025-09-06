@@ -56,13 +56,6 @@ Visit `http://localhost:3000` to access the EcoFinds application.
 - `frontend`: ReactJS frontend codebase.
 - `docs`: Documentation and additional resources.
 
-## Contribution
-
-We welcome contributors who share our passion for sustainability. Whether you're interested in frontend development, backend enhancements, or have ideas to improve the platform, we invite you to contribute and help us grow! Follow the [Contribution Guidelines](CONTRIBUTING.md) for more details.
-
-## Mission
-
-At EcoFinds, we believe in making sustainable fashion accessible to everyone. By offering a variety of eco-friendly clothing options and promoting ethical practices throughout the supply chain, we aim to contribute to a more sustainable and responsible fashion industry.
 
 ## License
 
